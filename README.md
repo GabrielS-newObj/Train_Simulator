@@ -1,4 +1,4 @@
-### Be sure the file to print "RelatorioDeViagem" can be found by DoMain class
+---Be sure the file to print "RelatorioDeViagem" can be found by DoMain class
 
 It simulates the operation of a train traveling across interconnected stations
 
